@@ -1,0 +1,42 @@
+# ESG ודיווח פחמן לבנייה ולנדל״ן
+
+> LCA ופחמן גלום לבניין, ערכי ייחוס, EPD, מצאי פליטות ומרשם וולונטרי, מפל״ס, דוח ESG וגילוי לפי רשות ניירות ערך, ו־CBAM. בפיקוח ד״ר לירן רז, 03-6022210.
+
+האתר שייך לקבוצת רזאור · ויטל הררי (רזאור הנדסה וייעוץ בע״מ). הליווי המקצועי בהובלת ד״ר לירן רז.
+טלפון: 03-6022210 · דוא״ל: info@razore.co.il
+
+- [דף הבית](https://liranraz99-netizen.github.io/razore-carbon-esg/): LCA ופחמן גלום לבניין, ערכי ייחוס, EPD, מצאי פליטות ומרשם וולונטרי, מפל״ס, דוח ESG וגילוי לפי רשות ניירות ערך, ו־CBAM. בפיקוח ד״ר לירן רז, 03-6022210.
+
+## עמודים עיקריים
+
+- [דף הבית](https://liranraz99-netizen.github.io/razore-carbon-esg/index.html): LCA ופחמן גלום לבניין, ערכי ייחוס, EPD, מצאי פליטות ומרשם וולונטרי, מפל״ס, דוח ESG וגילוי לפי רשות ניירות ערך, ו־CBAM. בפיקוח ד״ר לירן רז, 03-6022210.
+- [כל השירותים](https://liranraz99-netizen.github.io/razore-carbon-esg/services.html): שירותי ESG ופחמן: LCA לבניין, פחמן גלום, EPD, מרשם וולונטרי לגזי חממה, מפל״ס, דוח ESG, גילוי לפי רשות ניירות ערך ו־CBAM.
+- [LCA לבניין ופחמן גלום](https://liranraz99-netizen.github.io/razore-carbon-esg/service-wblca.html): הערכת מחזור חיים לבניין שלם (WBLCA): כתבי כמויות, EPD ונתוני ברירת מחדל, מודולים A1 עד D, ופחמן גלום לממ״ר, לפי המתודולוגיה שהמשרד להגנת הסביבה מקדם.
+- [השוואה לערכי הייחוס](https://liranraz99-netizen.github.io/razore-carbon-esg/service-benchmarks.html): השוואת הפרויקט לערכי הייחוס לפחמן גלום שפרסם המשרד להגנת הסביבה, ושימוש במחשבון חומרים דלי פחמן לבחינת חלופות.
+- [EPD למוצר בנייה](https://liranraz99-netizen.github.io/razore-carbon-esg/service-epd.html): ליווי יצרני חומרי בנייה בהכנת LCA ו־EPD לפי ISO 14025, EN 15804 ו־ISO 21930, ורישום לפי נוהל רישום ופרסום LCA ו־EPD של המשרד להגנת הסביבה.
+- [מצאי פליטות ומרשם וולונטרי](https://liranraz99-netizen.github.io/razore-carbon-esg/service-ghg-inventory.html): מצאי פליטות ארגוני לפי GHG Protocol ו־ISO 14064: היקפים 1, 2 ו־3, ודיווח למרשם הוולונטרי של המשרד להגנת הסביבה לפי הנחיות הדיווח.
+- [דיווח למפל״ס](https://liranraz99-netizen.github.io/razore-carbon-esg/service-prtr.html): בדיקה אם המפעל חייב בדיווח למפל״ס לפי חוק 2012, איסוף נתוני פליטות והעברות, והכנת הדיווח השנתי למשרד להגנת הסביבה.
+- [דוח ESG לנדל״ן ובנייה](https://liranraz99-netizen.github.io/razore-carbon-esg/service-esg-report.html): דוח ESG לחברת נדל״ן או בנייה: ניתוח מהותיות, מדדים סביבתיים, פחמן, מתודולוגיה, והתאמה למסגרות כמו GRI ו־SASB שמוזכרות במתווה רשות ניירות ערך.
+- [גילוי סיכונים סביבתיים](https://liranraz99-netizen.github.io/razore-carbon-esg/service-isa-disclosure.html): ליווי חברות ציבוריות בבנייה ובנדל״ן בגילוי סיכונים סביבתיים ואקלימיים, בהתייחס לביקורת הרוחב של רשות ניירות ערך מ־2024 ולמכתב מחלקת תאגידים.
+- [נתוני פליטות ל־CBAM](https://liranraz99-netizen.github.io/razore-carbon-esg/service-cbam.html): ליווי יצרנים ויצואנים ישראלים בהכנת נתוני פליטות גלומות למוצרים שבתחולת CBAM, כמו פלדה, אלומיניום ומלט, לפי דרישות הנציבות האירופית.
+- [כל החקיקה וההנחיות](https://liranraz99-netizen.github.io/razore-carbon-esg/regulations.html): רגולציה ב־ESG ופחמן: LCA, ערכי ייחוס, EPD, ת״י 5281, מרשם וולונטרי, מפל״ס, רשות ניירות ערך, CBAM והצעת חוק האקלים.
+- [LCA לבניין בישראל](https://liranraz99-netizen.github.io/razore-carbon-esg/reg-wblca.html): סקירת המתודולוגיה של המשרד להגנת הסביבה ל־LCA בבניין שלם: מודולים, אורך חיים של 50 שנה, ומאגר לאומי של נתוני LCA ו־EPD.
+- [ערכי ייחוס לפחמן גלום](https://liranraz99-netizen.github.io/razore-carbon-esg/reg-benchmarks.html): ערכי הייחוס לפחמן גלום שפרסם המשרד להגנת הסביבה ב־11.04.2024, ומחשבון החומרים דלי הפחמן.
+- [נוהל רישום LCA ו־EPD](https://liranraz99-netizen.github.io/razore-carbon-esg/reg-epd.html): נוהל המשרד להגנת הסביבה לרישום ולפרסום LCA ו־EPD של מוצרי בנייה, לפי ISO 14025, EN 15804 ו־ISO 21930.
+- [ת״י 5281 ופחמן](https://liranraz99-netizen.github.io/razore-carbon-esg/reg-5281.html): תוכנית העבודה של המשרד להגנת הסביבה ל־2026 כוללת רוויזיה בת״י 5281 תוך התאמתו ליעדי האקלים. מה זה אומר ליזמים.
+- [המרשם הוולונטרי](https://liranraz99-netizen.github.io/razore-carbon-esg/reg-voluntary-registry.html): המרשם הוולונטרי של המשרד להגנת הסביבה לדיווח על פליטות גזי חממה: מאז 2010, הנחיות דיווח בשני חלקים ומנגנון שעת האפס.
+- [חוק מפל״ס](https://liranraz99-netizen.github.io/razore-carbon-esg/reg-prtr.html): מפל״ס, מרשם פליטות והעברות לסביבה: החוק משנת 2012, הקשר לפרוטוקול קייב והדוח השנתי של המשרד.
+- [רשות ניירות ערך ו־ESG](https://liranraz99-netizen.github.io/razore-carbon-esg/reg-isa.html): מה פרסמה רשות ניירות ערך בנושא ESG: מתווה וולונטרי לדיווח (2021), מסמך למנהלי קרנות, ביקורת רוחב על גילוי סיכונים סביבתיים (2024) ומכתב מחלקת תאגידים.
+- [CBAM](https://liranraz99-netizen.github.io/razore-carbon-esg/reg-cbam.html): מה זה CBAM, על אילו מוצרים הוא חל, ומה המשמעות ליצרנים ישראלים שמייצאים לאיחוד האירופי.
+- [הצעת חוק האקלים](https://liranraz99-netizen.github.io/razore-carbon-esg/reg-climate-bill.html): הצעת חוק האקלים שפורסמה בכנסת: מה כדאי לדעת, ולמה צריך לבדוק את מעמדה העדכני לפני שמסתמכים עליה.
+- [מאמרים](https://liranraz99-netizen.github.io/razore-carbon-esg/articles.html): מאמרים על פחמן גלום, מודולים, EPD, היקפי פליטה, בטון ופלדה, ESG לנדל״ן, מפל״ס ו־CBAM.
+- [ערים](https://liranraz99-netizen.github.io/razore-carbon-esg/cities.html): ייעוץ פחמן גלום, LCA, EPD ו־ESG בערים בישראל: תל אביב, ירושלים, חיפה, רמת גן ועוד.
+- [שאלות ותשובות](https://liranraz99-netizen.github.io/razore-carbon-esg/faq.html): שאלות ותשובות על פחמן גלום, LCA, EPD, ערכי ייחוס, מרשם וולונטרי, מפל״ס, רשות ניירות ערך ו־CBAM.
+- [אודות](https://liranraz99-netizen.github.io/razore-carbon-esg/expert.html): ד״ר לירן רז וקבוצת רזאור הנדסה וייעוץ: ליווי מקצועי מול רשויות, מחקר שפורסם בביקורת עמיתים.
+- [הצעת מחיר](https://liranraz99-netizen.github.io/razore-carbon-esg/contact.html): פנייה לרזאור הנדסה וייעוץ: רזאור · ESG ופחמן בבנייה. הצעת מחיר במענה מהיר בימי העבודה, טלפון 03-6022210.
+
+## מידע נוסף
+
+- [מפת האתר](https://liranraz99-netizen.github.io/razore-carbon-esg/sitemap.xml)
+- [הצהרת נגישות](https://liranraz99-netizen.github.io/razore-carbon-esg/accessibility.html)
+- [מדיניות פרטיות](https://liranraz99-netizen.github.io/razore-carbon-esg/privacy.html)
