@@ -12,4 +12,4 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://liranraz99-netizen.github.io/razore-carbon-esg/sitemap.xml
+Sitemap: https://carbon-israel.com/sitemap.xml
